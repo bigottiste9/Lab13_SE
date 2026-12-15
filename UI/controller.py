@@ -56,3 +56,4 @@ class Controller:
         self._view._lst_result.controls.append(ft.Text(f"Costo massimo: {costo:.6f}"))
         self._view._lst_result.controls.append(ft.Text("Cammino: " + " → ".join(g.id_gene for g in cammino)))
         self._view.update_page()
+
